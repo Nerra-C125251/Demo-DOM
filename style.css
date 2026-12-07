@@ -4,3 +4,7 @@
     text-transform: uppercase;
     font-size: 64px;
 }
+
+.d-none{
+    display: none;
+}
