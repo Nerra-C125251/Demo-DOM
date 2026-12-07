@@ -32,6 +32,7 @@ let header= document.querySelector("header")
 console.log(header)
 //récupérer l'élément Hero
 let Hero =document.querySelector(".bg-hero")
+
 //j'écoute le scroll
 window.addEventListener("scroll",()=>{
     //console.log("J'ai scrollé")
@@ -39,11 +40,14 @@ window.addEventListener("scroll",()=>{
 if (window.scrollY > Hero.clientHeight){
     //alors rajouter la classe background color au header
     header.classList.add("bg-black")
+    laterale.classList.remove("bg-gris")
     laterale.classList.add("bg-black")
     //sinon je retire
 }else{
     header.classList.remove("bg-black")
     laterale.classList.remove("bg-black")
+     laterale.classList.remove("bg-black")
+     laterale.classList.add("bg-gris")
 }
 })
 
