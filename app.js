@@ -84,6 +84,24 @@ MySpecial.addEventListener("click",()=>{
     alert("Attention, derrière toi !")
 })
 
+burger.addEventListener("click",()=>{
+    burger.classList.toggle("textcolor")
+    let selection2 = document.querySelector(".textcolor")
+    //si il est selectionnée
+    if(selection2){
+        //alors ajouter la classe laterale-opened
+        laterale.classList.toggle("laterale-opened")
+        //changer l'élément burger en croix pour fermer
+        burger.innerHTML='<i class="ph ph-x"></i'
+    //sinon
+    }else{
+        burger.addEventListener("click",()=>{
+            burger.classList.toggle("textcolor")
+        })
+        laterale.classList.remove("laterale-opened")
+        burger.innerHTML='<i class="ph ph-list"></i>'
+    }
+})
 
 
 

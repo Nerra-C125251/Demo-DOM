@@ -22,6 +22,9 @@ squares.forEach(square=>{
         console.log(square)
     })
 })
+
+
+
 /*--------Exercice 5--------*/
 
 //récupérer l'élément header
@@ -36,24 +39,29 @@ window.addEventListener("scroll",()=>{
 if (window.scrollY > Hero.clientHeight){
     //alors rajouter la classe background color au header
     header.classList.add("bg-black")
+    laterale.classList.add("bg-black")
     //sinon je retire
 }else{
     header.classList.remove("bg-black")
+    laterale.classList.remove("bg-black")
 }
 })
 
+
 /*--------Exercice 6--------*/
 //récupérer l'élément burger
-let burger=document.querySelector(".ph")
+let burger=document.getElementById("burger")
+//récupérer l'élément latéral
+let laterale=document.querySelector(".laterale")
+
 //mettre un micro pour savoir quand on click
+
 burger.addEventListener("click",()=>{
-    burger.classList.toggle("textcolor")
-    let selection2=document.querySelector("textcolor")
-    if(selection2){
-        //alors on ouvre un menu
-        //et une croix apparait
-        burger.innerHTML=`<i class="ph ph-x"></i>`
-    }else{
-        //alors il se referme
-    }
+    // j'ouvre le menu lateral (je lui donne la classe lateral-opened si il l'a pas), je le ferme si il l'a (je lui enleve)
+    laterale.classList.toggle("laterale-opened")
+    if (laterale.classList.contains("laterale-opened")) {
+    burger.innerHTML = '<i class="ph ph-x"></i>';
+  } else {
+    burger.innerHTML = '<i class="ph ph-list"></i>';
+  }
 })
